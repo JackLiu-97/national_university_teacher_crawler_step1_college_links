@@ -1,0 +1,194 @@
+[
+  {
+    "college_name": "数学科学学院",
+    "url": "https://math.ustc.edu.cn/"
+  },
+  {
+    "college_name": "物理学院",
+    "url": "https://physics.ustc.edu.cn/"
+  },
+  {
+    "college_name": "物理系",
+    "url": "https://phys.ustc.edu.cn/"
+  },
+  {
+    "college_name": "近代物理系",
+    "url": "https://mphy.ustc.edu.cn/"
+  },
+  {
+    "college_name": "天文学系",
+    "url": "https://astro.ustc.edu.cn/"
+  },
+  {
+    "college_name": "工程与应用物理系",
+    "url": "https://eap.ustc.edu.cn/"
+  },
+  {
+    "college_name": "化学与材料科学学院",
+    "url": "https://scms.ustc.edu.cn/"
+  },
+  {
+    "college_name": "化学物理系",
+    "url": "https://dcp.ustc.edu.cn/"
+  },
+  {
+    "college_name": "应用化学系",
+    "url": "https://applchem.ustc.edu.cn/"
+  },
+  {
+    "college_name": "材料科学与工程系",
+    "url": "https://mse.ustc.edu.cn/"
+  },
+  {
+    "college_name": "化学系",
+    "url": "https://chem.ustc.edu.cn/"
+  },
+  {
+    "college_name": "高分子科学与工程系",
+    "url": "https://polymer.ustc.edu.cn/"
+  },
+  {
+    "college_name": "工程科学学院",
+    "url": "https://ses.ustc.edu.cn/"
+  },
+  {
+    "college_name": "近代力学系",
+    "url": "https://mech.ustc.edu.cn/"
+  },
+  {
+    "college_name": "精密机械与精密仪器系",
+    "url": "https://pmpi.ustc.edu.cn/"
+  },
+  {
+    "college_name": "热科学和能源工程系",
+    "url": "https://tsee.ustc.edu.cn/"
+  },
+  {
+    "college_name": "安全科学与工程系",
+    "url": "https://safetyse.ustc.edu.cn/"
+  },
+  {
+    "college_name": "信息与智能学部",
+    "url": "https://iid.ustc.edu.cn/main.htm"
+  },
+  {
+    "college_name": "信息科学技术学院",
+    "url": "https://sist.ustc.edu.cn/"
+  },
+  {
+    "college_name": "电子工程与信息科学系",
+    "url": "https://eeis.ustc.edu.cn/"
+  },
+  {
+    "college_name": "自动化系",
+    "url": "https://auto.ustc.edu.cn/"
+  },
+  {
+    "college_name": "计算机科学与技术学院",
+    "url": "https://cs.ustc.edu.cn/"
+  },
+  {
+    "college_name": "人工智能与数据科学学院",
+    "url": "https://saids.ustc.edu.cn"
+  },
+  {
+    "college_name": "网络空间安全学院",
+    "url": "https://cybersec.ustc.edu.cn/"
+  },
+  {
+    "college_name": "集成电路学院(国家示范性微电子学院)",
+    "url": "https://sme.ustc.edu.cn/"
+  },
+  {
+    "college_name": "软件学院",
+    "url": "https://sse.ustc.edu.cn/"
+  },
+  {
+    "college_name": "地球和空间科学学院",
+    "url": "https://ess.ustc.edu.cn/"
+  },
+  {
+    "college_name": "生命科学与医学部",
+    "url": "https://biomed.ustc.edu.cn/"
+  },
+  {
+    "college_name": "生命科学学院",
+    "url": "https://biox.ustc.edu.cn/"
+  },
+  {
+    "college_name": "基础医学院",
+    "url": "https://jcyx.ustc.edu.cn/"
+  },
+  {
+    "college_name": "临床医学院",
+    "url": "https://lcyx.ustc.edu.cn/"
+  },
+  {
+    "college_name": "生物医学工程学院",
+    "url": "https://bme.ustc.edu.cn"
+  },
+  {
+    "college_name": "管理学院",
+    "url": "https://som.ustc.edu.cn/"
+  },
+  {
+    "college_name": "工商管理系",
+    "url": "https://som.ustc.edu.cn/dba/list.htm"
+  },
+  {
+    "college_name": "管理科学系",
+    "url": "https://som.ustc.edu.cn/dms/list.htm"
+  },
+  {
+    "college_name": "统计与金融系",
+    "url": "https://som.ustc.edu.cn/dsf/list.htm"
+  },
+  {
+    "college_name": "公共管理学院",
+    "url": "https://sppm.ustc.edu.cn/"
+  },
+  {
+    "college_name": "人文与社会科学学院",
+    "url": "https://hsss.ustc.edu.cn/"
+  },
+  {
+    "college_name": "科技史与科技考古系",
+    "url": "https://hsta.ustc.edu.cn/"
+  },
+  {
+    "college_name": "科技传播系",
+    "url": "https://stc.ustc.edu.cn/"
+  },
+  {
+    "college_name": "科技哲学系",
+    "url": "https://sts.ustc.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://marx.ustc.edu.cn/"
+  },
+  {
+    "college_name": "环境学院",
+    "url": "https://soe.ustc.edu.cn"
+  },
+  {
+    "college_name": "核科学技术学院",
+    "url": "https://www.snst.ustc.edu.cn/"
+  },
+  {
+    "college_name": "未来技术学院",
+    "url": "http://set.ustc.edu.cn"
+  },
+  {
+    "college_name": "国家卓越工程师学院",
+    "url": "https://see.ustc.edu.cn/"
+  },
+  {
+    "college_name": "科技商学院",
+    "url": "https://fbs.ustc.edu.cn/"
+  },
+  {
+    "college_name": "环境科学与光电技术学院（科教融合学院）",
+    "url": "https://env.ustc.edu.cn/"
+  }
+]

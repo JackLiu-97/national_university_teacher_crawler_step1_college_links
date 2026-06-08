@@ -1,0 +1,30 @@
+[
+  {
+    "college_name": "人文学部",
+    "url": "http://fah.zju.edu.cn/"
+  },
+  {
+    "college_name": "社会科学学部",
+    "url": "http://www.fss.zju.edu.cn/"
+  },
+  {
+    "college_name": "理学部",
+    "url": "http://www.css.zju.edu.cn/"
+  },
+  {
+    "college_name": "工学部",
+    "url": "http://www.fe.zju.edu.cn/"
+  },
+  {
+    "college_name": "信息学部",
+    "url": "http://fit.zju.edu.cn/"
+  },
+  {
+    "college_name": "农业生命环境学部",
+    "url": "http://www.fale.zju.edu.cn/"
+  },
+  {
+    "college_name": "医药学部",
+    "url": "http://fmp.zju.edu.cn/"
+  }
+]

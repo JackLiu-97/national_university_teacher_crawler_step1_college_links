@@ -1,0 +1,82 @@
+[
+  {
+    "college_name": "航空学院",
+    "url": "http://aero.nuaa.edu.cn/"
+  },
+  {
+    "college_name": "能源与动力学院",
+    "url": "http://cepe.nuaa.edu.cn/"
+  },
+  {
+    "college_name": "自动化学院",
+    "url": "http://cae.nuaa.edu.cn/"
+  },
+  {
+    "college_name": "电子信息工程学院",
+    "url": "http://ceie.nuaa.edu.cn"
+  },
+  {
+    "college_name": "机电学院",
+    "url": "http://cmee.nuaa.edu.cn"
+  },
+  {
+    "college_name": "材料科学与技术学院",
+    "url": "http://msc.nuaa.edu.cn"
+  },
+  {
+    "college_name": "民航学院",
+    "url": "http://cca.nuaa.edu.cn"
+  },
+  {
+    "college_name": "数学学院",
+    "url": "http://math.nuaa.edu.cn/"
+  },
+  {
+    "college_name": "经济与管理学院",
+    "url": "http://cem.nuaa.edu.cn"
+  },
+  {
+    "college_name": "人文与社会科学学院",
+    "url": "http://rw.nuaa.edu.cn"
+  },
+  {
+    "college_name": "艺术学院",
+    "url": "http://ysxy.nuaa.edu.cn"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://cfl.nuaa.edu.cn"
+  },
+  {
+    "college_name": "航天学院",
+    "url": "http://astro.nuaa.edu.cn"
+  },
+  {
+    "college_name": "计算机科学与技术学院",
+    "url": "http://cs.nuaa.edu.cn"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://nhmy.nuaa.edu.cn/"
+  },
+  {
+    "college_name": "长空学院",
+    "url": "http://changkong.nuaa.edu.cn"
+  },
+  {
+    "college_name": "国际教育学院",
+    "url": "http://cie.nuaa.edu.cn"
+  },
+  {
+    "college_name": "通用航空与飞行学院",
+    "url": "http://cgaf.nuaa.edu.cn"
+  },
+  {
+    "college_name": "物理学院",
+    "url": "https://physics.nuaa.edu.cn/"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "http://jxjy.nuaa.edu.cn"
+  }
+]

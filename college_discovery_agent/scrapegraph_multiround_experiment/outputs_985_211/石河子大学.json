@@ -1,0 +1,90 @@
+[
+  {
+    "college_name": "化学化工学院",
+    "url": "http://hgxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "机械电气工程学院",
+    "url": "http://jdxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "水利建筑工程学院",
+    "url": "http://sjxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "食品学院",
+    "url": "http://spxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "信息科学与技术学院（网络空间安全学院）",
+    "url": "http://cs.shzu.edu.cn"
+  },
+  {
+    "college_name": "农学院",
+    "url": "http://nxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "动物科技学院",
+    "url": "http://dkxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "医学院",
+    "url": "http://yixy.shzu.edu.cn"
+  },
+  {
+    "college_name": "药学院",
+    "url": "http://yaoxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "生命科学学院",
+    "url": "http://skxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "理学院",
+    "url": "http://lxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "经济与管理学院",
+    "url": "http://sem.shzu.edu.cn"
+  },
+  {
+    "college_name": "师范学院",
+    "url": "http://sfxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://mksxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "法学院",
+    "url": "http://zfxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://wyxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "体育学院",
+    "url": "http://tyxy.shzu.edu.cn/"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "http://sce.shzu.edu.cn/"
+  },
+  {
+    "college_name": "兵团教育学院",
+    "url": "https://sfxy.shzu.edu.cn/"
+  },
+  {
+    "college_name": "能源与材料学院",
+    "url": "https://ncxy.shzu.edu.cn/"
+  },
+  {
+    "college_name": "城市与环境学院",
+    "url": "http://chxy.shzu.edu.cn"
+  },
+  {
+    "college_name": "公共卫生学院",
+    "url": "https://ggwsxy.shzu.edu.cn/"
+  }
+]

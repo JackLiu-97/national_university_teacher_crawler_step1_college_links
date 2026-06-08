@@ -1,0 +1,82 @@
+[
+  {
+    "college_name": "英语学院",
+    "url": "http://seis.bfsu.edu.cn"
+  },
+  {
+    "college_name": "俄语学院",
+    "url": "http://ru.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "欧洲语言文化学院",
+    "url": "http://europe.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "德语学院",
+    "url": "http://de.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "法语语言文化学院",
+    "url": "http://french.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "西班牙语葡萄牙语学院",
+    "url": "http://xpyx.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "阿拉伯学院",
+    "url": "http://arab.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "非洲学院",
+    "url": "http://af.bfsu.edu.cn"
+  },
+  {
+    "college_name": "亚洲学院",
+    "url": "https://asian.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "高级翻译学院",
+    "url": "http://gsti.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "中国语言文学学院",
+    "url": "http://iei.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "国际商学院",
+    "url": "http://ibs.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "国际关系学院",
+    "url": "http://sird.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "法学院",
+    "url": "http://sl.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://marxism.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "专用英语学院",
+    "url": "http://sesp.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "信息科学技术学院",
+    "url": "http://sist.bfsu.edu.cn/"
+  },
+  {
+    "college_name": "教育学院",
+    "url": "https://gse.bfsu.edu.cn"
+  },
+  {
+    "college_name": "北外学院",
+    "url": "https://bwxy.bfsu.edu.cn"
+  },
+  {
+    "college_name": "国际组织学院",
+    "url": "http://sio.bfsu.edu.cn"
+  }
+]

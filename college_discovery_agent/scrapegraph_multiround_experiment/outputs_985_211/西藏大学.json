@@ -1,0 +1,58 @@
+[
+  {
+    "college_name": "理学院",
+    "url": "https://lxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "工学院",
+    "url": "https://gxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "艺术学院",
+    "url": "https://ysxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "经济与管理学院",
+    "url": "https://jgxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "信息科学技术学院",
+    "url": "https://it.utibet.edu.cn/"
+  },
+  {
+    "college_name": "生态环境学院",
+    "url": "https://ee.utibet.edu.cn/"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "https://jxjy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "文学院",
+    "url": "https://wxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "https://lwxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "政法学院",
+    "url": "https://zfxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "教育学院",
+    "url": "https://jyxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://szb.utibet.edu.cn/"
+  },
+  {
+    "college_name": "财经学院",
+    "url": "https://cjxy.utibet.edu.cn/"
+  },
+  {
+    "college_name": "医学院",
+    "url": "https://yxy.utibet.edu.cn/"
+  }
+]

@@ -1,0 +1,13 @@
+[project]
+name = "national-university-teacher-crawler-step1"
+version = "0.1.0"
+description = "Step 1 of a national university teacher crawler: discover college/school URLs from university homepages."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-openai>=1.2.2",
+    "openpyxl>=3.1.5",
+    "playwright>=1.60.0",
+    "scrapegraph-py>=2.1.0",
+    "scrapegraphai>=2.1.3",
+]

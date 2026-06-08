@@ -1,0 +1,190 @@
+[
+  {
+    "college_name": "地球科学学院",
+    "url": "http://www.cup.edu.cn/geosci"
+  },
+  {
+    "college_name": "地质学系",
+    "url": "https://www.cup.edu.cn/geosci/jgsz/dzxx/index.htm"
+  },
+  {
+    "college_name": "油气勘探与开发地质系",
+    "url": "https://www.cup.edu.cn/geosci/jgsz/yqktykfdzx/index.htm"
+  },
+  {
+    "college_name": "能源地质工程系",
+    "url": "https://www.cup.edu.cn/geosci/jgsz/nydzgcx/index.htm"
+  },
+  {
+    "college_name": "石油工程学院",
+    "url": "http://www.cup.edu.cn/oil/"
+  },
+  {
+    "college_name": "油气井工程系",
+    "url": "https://www.cup.edu.cn/oil/xygk/jgsz/gxjj/yqjgcxa/index.htm"
+  },
+  {
+    "college_name": "油气田开发工程系",
+    "url": "https://www.cup.edu.cn/oil/xygk/jgsz/gxjj/yqtkfgcxa/index.htm"
+  },
+  {
+    "college_name": "工程力学系",
+    "url": "https://www.cup.edu.cn/oil/xygk/jgsz/gxjj/gclxxa/index.htm"
+  },
+  {
+    "college_name": "化学工程与环境学院",
+    "url": "http://www.cup.edu.cn/chem/"
+  },
+  {
+    "college_name": "化学工艺系",
+    "url": "https://www.cup.edu.cn/chem/xygk/jgsz/hxgyx2/index.htm"
+  },
+  {
+    "college_name": "化学工程系",
+    "url": "https://www.cup.edu.cn/chem/xygk/jgsz/hxgcx2/index.htm"
+  },
+  {
+    "college_name": "环境科学与工程系",
+    "url": "https://www.cup.edu.cn/chem/xygk/jgsz/hjkxygcx2/index.htm"
+  },
+  {
+    "college_name": "能源与催化工程系",
+    "url": "https://www.cup.edu.cn/chem/xygk/jgsz/nyychgcx2/index.htm"
+  },
+  {
+    "college_name": "机械与储运工程学院",
+    "url": "http://www.cup.edu.cn/mte/"
+  },
+  {
+    "college_name": "机电工程系",
+    "url": "https://www.cup.edu.cn/mte/xygk/xszx/dd65d6d195a64ed8a83aa98b452a97f2.htm"
+  },
+  {
+    "college_name": "油气储运工程系",
+    "url": "https://www.cup.edu.cn/mte/xygk/xszx/8dc4d4a80c9f4758a70a6f7c9bec40a4.htm"
+  },
+  {
+    "college_name": "能源与动力工程系",
+    "url": "https://www.cup.edu.cn/mte/xygk/xszx/43267e0d09444f8ca2dcaee3972417d9.htm"
+  },
+  {
+    "college_name": "过程装备系",
+    "url": "https://www.cup.edu.cn/mte/xygk/xszx/a05bf23ab7f94737b9de6cdf23e2ca13.htm"
+  },
+  {
+    "college_name": "地球物理学院",
+    "url": "http://www.cup.edu.cn/geophysics/"
+  },
+  {
+    "college_name": "物探系",
+    "url": "https://www.cup.edu.cn/geophysics/xygk/jgsz/wtx/index.htm"
+  },
+  {
+    "college_name": "测井系",
+    "url": "https://www.cup.edu.cn/geophysics/xygk/jgsz/cjx/index.htm"
+  },
+  {
+    "college_name": "固体地球物理系",
+    "url": "https://www.cup.edu.cn/geophysics/xygk/jgsz/gtdqwlx/index.htm"
+  },
+  {
+    "college_name": "安全与海洋工程学院",
+    "url": "http://www.cup.edu.cn/safety/"
+  },
+  {
+    "college_name": "海洋油气工程系",
+    "url": "https://www.cup.edu.cn/safety/xygk/jgsz/hyyqgcx1/index.htm"
+  },
+  {
+    "college_name": "安全工程系",
+    "url": "https://www.cup.edu.cn/safety/xygk/jgsz/aqgcx1/index.htm"
+  },
+  {
+    "college_name": "新能源与材料学院",
+    "url": "http://www.cup.edu.cn/cnem/"
+  },
+  {
+    "college_name": "材料科学与工程系",
+    "url": "https://www.cup.edu.cn/cnem/gzzd/f11702fa5adc4ad48a4e49ec2288aa4b.htm"
+  },
+  {
+    "college_name": "新能源科学与工程系",
+    "url": "https://www.cup.edu.cn/cnem/gzzd/96523025e86f468ea0fb3246b8880d25.htm"
+  },
+  {
+    "college_name": "储能科学与工程系",
+    "url": "https://www.cup.edu.cn/cnem/gzzd/ba339d0bb58f411fa00b243280bc5c5b.htm"
+  },
+  {
+    "college_name": "人工智能学院",
+    "url": "http://www.cup.edu.cn/cise/"
+  },
+  {
+    "college_name": "自动化系",
+    "url": "https://www.cup.edu.cn/cupai/xygk/jgsz/zdhx/index.htm"
+  },
+  {
+    "college_name": "计算机科学与技术系",
+    "url": "https://www.cup.edu.cn/cupai/xygk/jgsz/jsjx/index.htm"
+  },
+  {
+    "college_name": "电子信息工程系",
+    "url": "https://www.cup.edu.cn/cupai/xygk/jgsz/dzxxgcx/index.htm"
+  },
+  {
+    "college_name": "智能科学与技术系",
+    "url": "https://www.cup.edu.cn/cupai/xygk/jgsz/rjgcx/index.htm"
+  },
+  {
+    "college_name": "理学院",
+    "url": "http://www.cup.edu.cn/science/"
+  },
+  {
+    "college_name": "数学系",
+    "url": "https://www.cup.edu.cn/science/jgsz/sxx/sxxzlm/index.htm"
+  },
+  {
+    "college_name": "物理系",
+    "url": "https://www.cup.edu.cn/science/jgsz/wlx/wlxzlm/index.htm"
+  },
+  {
+    "college_name": "应用化学系",
+    "url": "https://www.cup.edu.cn/science/jgsz/yhx/yhxzlm/index.htm"
+  },
+  {
+    "college_name": "经济管理学院",
+    "url": "http://www.cup.edu.cn/sba/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://www.cup.edu.cn/rwsk/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://www.cup.edu.cn/dfl/"
+  },
+  {
+    "college_name": "英语系",
+    "url": "https://www.cup.edu.cn/dfl/xygk/jgsz/jxxb/df4e789b437840b6a55d28c696619269.htm"
+  },
+  {
+    "college_name": "公共英语教学部",
+    "url": "https://www.cup.edu.cn/dfl/xygk/jgsz/jxxb/fa6f1d983d644ba3a6078c84e4a20f40.htm"
+  },
+  {
+    "college_name": "亚欧语教学部",
+    "url": "https://www.cup.edu.cn/dfl/xygk/jgsz/jxxb/92edff847e2a436991d2e09f6b661a43.htm"
+  },
+  {
+    "college_name": "教育学院",
+    "url": "https://www.cup.edu.cn/tiyubu/sydh/index.htm"
+  },
+  {
+    "college_name": "未来能源学院",
+    "url": "https://www.cup.edu.cn/cei/index.htm"
+  },
+  {
+    "college_name": "塔尔萨国际能源学院",
+    "url": "https://www.cup.edu.cn/iec/"
+  }
+]

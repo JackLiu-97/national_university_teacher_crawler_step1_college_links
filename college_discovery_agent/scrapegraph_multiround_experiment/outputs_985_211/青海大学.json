@@ -1,0 +1,70 @@
+[
+  {
+    "college_name": "医学院",
+    "url": "http://yxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "农牧学院",
+    "url": "http://nmxy1.qhu.edu.cn/"
+  },
+  {
+    "college_name": "化工学院",
+    "url": "http://hgxy.qhu.edu.cn"
+  },
+  {
+    "college_name": "财经学院",
+    "url": "http://cjxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "机械工程学院",
+    "url": "http://jxxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "能源与电气工程学院",
+    "url": "https://seee.qhu.edu.cn"
+  },
+  {
+    "college_name": "土木水利学院",
+    "url": "https://tsxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "生态环境工程学院",
+    "url": "http://stxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "藏医学院",
+    "url": "http://zyxy.qhu.edu.cn"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://mks.qhu.edu.cn/"
+  },
+  {
+    "college_name": "地质工程学院",
+    "url": "http://dzgc.qhu.edu.cn"
+  },
+  {
+    "college_name": "计算机技术与应用学院",
+    "url": "http://cs.qhu.edu.cn/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "https://wgyxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "数理学院",
+    "url": "https://slxy.qhu.edu.cn"
+  },
+  {
+    "college_name": "人文学院",
+    "url": "https://rwxy.qhu.edu.cn/"
+  },
+  {
+    "college_name": "药学院",
+    "url": "https://pharm.qhu.edu.cn/"
+  },
+  {
+    "college_name": "林草学院",
+    "url": "https://lcxy.qhu.edu.cn/"
+  }
+]

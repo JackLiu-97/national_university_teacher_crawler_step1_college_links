@@ -1,0 +1,86 @@
+[
+  {
+    "college_name": "金融学院",
+    "url": "https://jinrong.swufe.edu.cn/"
+  },
+  {
+    "college_name": "经济学院",
+    "url": "https://econ.swufe.edu.cn/"
+  },
+  {
+    "college_name": "会计学院",
+    "url": "https://kj.swufe.edu.cn/"
+  },
+  {
+    "college_name": "统计与数据科学学院",
+    "url": "https://stat.swufe.edu.cn/"
+  },
+  {
+    "college_name": "工商管理学院",
+    "url": "https://gs.swufe.edu.cn/"
+  },
+  {
+    "college_name": "财政税务学院",
+    "url": "https://spft.swufe.edu.cn/"
+  },
+  {
+    "college_name": "国际商学院",
+    "url": "https://sib.swufe.edu.cn/"
+  },
+  {
+    "college_name": "管理科学与工程学院",
+    "url": "https://gk.swufe.edu.cn/"
+  },
+  {
+    "college_name": "计算机与人工智能学院",
+    "url": "https://it.swufe.edu.cn/"
+  },
+  {
+    "college_name": "法学院",
+    "url": "https://lawschool.swufe.edu.cn/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "https://jmwy.swufe.edu.cn/"
+  },
+  {
+    "college_name": "公共管理学院",
+    "url": "https://spa.swufe.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://mks.swufe.edu.cn/"
+  },
+  {
+    "college_name": "数学学院",
+    "url": "https://math.swufe.edu.cn/"
+  },
+  {
+    "college_name": "人文与艺术学院",
+    "url": "https://rwxy.swufe.edu.cn/"
+  },
+  {
+    "college_name": "体育学院",
+    "url": "https://tyxy.swufe.edu.cn/"
+  },
+  {
+    "college_name": "特拉华数据科学学院",
+    "url": "https://dids.swufe.edu.cn/"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "https://xczx.swufe.edu.cn/"
+  },
+  {
+    "college_name": "国际教育学院",
+    "url": "https://international.swufe.edu.cn/"
+  },
+  {
+    "college_name": "西部商学院",
+    "url": "https://wbs.swufe.edu.cn/"
+  },
+  {
+    "college_name": "出国留学预备学院",
+    "url": "https://liuxue.swufe.edu.cn/"
+  }
+]

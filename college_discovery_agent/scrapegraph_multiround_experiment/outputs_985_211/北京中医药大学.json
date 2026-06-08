@@ -1,0 +1,50 @@
+[
+  {
+    "college_name": "中医学院",
+    "url": "https://jichu.bucm.edu.cn/"
+  },
+  {
+    "college_name": "中药学院",
+    "url": "http://zhongyao.bucm.edu.cn"
+  },
+  {
+    "college_name": "生命科学学院",
+    "url": "http://shengming.bucm.edu.cn/"
+  },
+  {
+    "college_name": "针灸推拿学院",
+    "url": "http://zhentui.bucm.edu.cn"
+  },
+  {
+    "college_name": "岐黄学院",
+    "url": "https://qihuang.bucm.edu.cn/"
+  },
+  {
+    "college_name": "护理学院",
+    "url": "http://huli.bucm.edu.cn"
+  },
+  {
+    "college_name": "管理学院",
+    "url": "http://guanli.bucm.edu.cn/"
+  },
+  {
+    "college_name": "人文学院",
+    "url": "http://renwen.bucm.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://mks.bucm.edu.cn/"
+  },
+  {
+    "college_name": "国学院",
+    "url": "http://gxy.bucm.edu.cn"
+  },
+  {
+    "college_name": "体育教学部",
+    "url": "http://tyb.bucm.edu.cn"
+  },
+  {
+    "college_name": "国际教育学院（国家中医国际传播中心）",
+    "url": "https://iec.bucm.edu.cn/index.htm"
+  }
+]

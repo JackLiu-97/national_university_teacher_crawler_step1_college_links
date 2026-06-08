@@ -1,0 +1,318 @@
+[
+  {
+    "college_name": "建筑学院",
+    "url": "http://www.arch.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "土木水利学院",
+    "url": "http://www.civil.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "土木工程系",
+    "url": "http://www.civil.tsinghua.edu.cn/ce"
+  },
+  {
+    "college_name": "水利水电工程系",
+    "url": "http://www.civil.tsinghua.edu.cn/he"
+  },
+  {
+    "college_name": "建设管理系",
+    "url": "http://www.civil.tsinghua.edu.cn/cm"
+  },
+  {
+    "college_name": "环境学院",
+    "url": "http://www.env.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "机械工程学院 *",
+    "url": "http://www.sme.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "机械工程系",
+    "url": "http://me.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "精密仪器系",
+    "url": "http://www.dpi.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "能源与动力工程系",
+    "url": "https://www.depe.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "车辆与运载学院",
+    "url": "http://www.svm.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "工业工程系",
+    "url": "http://www.ie.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "航天航空学院",
+    "url": "http://www.hy.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "信息科学技术学院 *",
+    "url": "http://www.sist.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "电子工程系",
+    "url": "http://www.ee.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "计算机科学与技术系",
+    "url": "http://www.cs.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "自动化系",
+    "url": "http://www.au.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "集成电路学院",
+    "url": "http://www.sic.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "软件学院",
+    "url": "https://www.thss.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "人工智能学院",
+    "url": "https://collegeai.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "材料学院",
+    "url": "http://www.mse.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "电机工程与应用电子技术系",
+    "url": "http://www.eea.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "工程物理系",
+    "url": "http://www.ep.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "化学工程系",
+    "url": "http://www.chemeng.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "安全科学学院",
+    "url": "https://www.ssafs.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "数学科学系",
+    "url": "http://www.math.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "物理系",
+    "url": "http://www.phys.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "化学系",
+    "url": "http://www.chem.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "天文系",
+    "url": "http://astro.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "心理与认知科学系",
+    "url": "https://www.pcs.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "统计与数据科学系",
+    "url": "https://www.stat.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "生命科学学院",
+    "url": "http://life.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "医学院（TM）",
+    "url": "https://www.med.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "基础医学院",
+    "url": "https://www.bms.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "药学院",
+    "url": "https://www.sps.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "生物医学工程学院",
+    "url": "https://bme.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "医疗管理学院",
+    "url": "https://www.shm.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "万科公共卫生与健康学院",
+    "url": "http://vsph.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "经济管理学院",
+    "url": "http://www.sem.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "会计系",
+    "url": "https://www.sem.tsinghua.edu.cn/ac/"
+  },
+  {
+    "college_name": "经济系",
+    "url": "https://www.sem.tsinghua.edu.cn/ec/"
+  },
+  {
+    "college_name": "金融系",
+    "url": "https://www.sem.tsinghua.edu.cn/fin/"
+  },
+  {
+    "college_name": "创新创业与战略系",
+    "url": "https://www.sem.tsinghua.edu.cn/ies/"
+  },
+  {
+    "college_name": "领导力与组织管理系",
+    "url": "https://www.sem.tsinghua.edu.cn/lom/"
+  },
+  {
+    "college_name": "管理科学与工程系",
+    "url": "https://www.sem.tsinghua.edu.cn/mse/"
+  },
+  {
+    "college_name": "市场营销系",
+    "url": "https://www.sem.tsinghua.edu.cn/mark/"
+  },
+  {
+    "college_name": "公共管理学院",
+    "url": "http://www.sppm.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://www.smarx.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "人文学院",
+    "url": "http://www.rwxy.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "中国语言文学系",
+    "url": "http://www.zhongwen.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "历史系",
+    "url": "http://www.lsx.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "科学史系",
+    "url": "http://www.dhs.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "哲学系",
+    "url": "http://www.phil.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "外国语言文学系",
+    "url": "https://www.dfll.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "社会科学学院",
+    "url": "http://www.sss.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "社会学系",
+    "url": "http://www.soc.tsinghua.edu.cn/index.htm"
+  },
+  {
+    "college_name": "政治学系",
+    "url": "http://www.dps.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "国际关系学系",
+    "url": "http://www.dir.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "法学院",
+    "url": "http://www.law.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "五道口金融学院",
+    "url": "http://www.pbcsf.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "美术学院",
+    "url": "http://www.ad.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "教育学院",
+    "url": "https://se.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "苏世民书院",
+    "url": "http://www.sc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "新雅书院",
+    "url": "http://www.xyc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "致理书院",
+    "url": "http://www.zlc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "未央书院",
+    "url": "http://www.wyc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "探微书院",
+    "url": "http://www.twc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "行健书院",
+    "url": "http://www.xjc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "求真书院",
+    "url": "https://qzc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "为先书院",
+    "url": "https://www.wxc.tsinghua.edu.cn"
+  },
+  {
+    "college_name": "秀钟书院",
+    "url": "https://www.xzc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "笃实书院",
+    "url": "https://www.dsc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "至善书院",
+    "url": "https://www.zsc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "无穹书院",
+    "url": "https://wqc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "紫荆书院",
+    "url": "https://zijingcollege.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "自强书院",
+    "url": "https://zqc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "水木书院",
+    "url": "https://smc.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "全球创新学院",
+    "url": "http://gix.tsinghua.edu.cn/"
+  },
+  {
+    "college_name": "国家卓越工程师学院",
+    "url": "https://www.ngce.tsinghua.edu.cn/"
+  }
+]

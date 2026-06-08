@@ -1,0 +1,54 @@
+[
+  {
+    "college_name": "药学院",
+    "url": "http://yxy.cpu.edu.cn/"
+  },
+  {
+    "college_name": "中药学院",
+    "url": "http://zyxy.cpu.edu.cn"
+  },
+  {
+    "college_name": "生命科学与技术学院",
+    "url": "http://sky.cpu.edu.cn"
+  },
+  {
+    "college_name": "国际医药商学院",
+    "url": "http://sxy.cpu.edu.cn"
+  },
+  {
+    "college_name": "理学院",
+    "url": "http://lxy.cpu.edu.cn/"
+  },
+  {
+    "college_name": "工学院",
+    "url": "http://gxy.cpu.edu.cn/"
+  },
+  {
+    "college_name": "基础医学与临床药学学院",
+    "url": "http://bmcp.cpu.edu.cn/"
+  },
+  {
+    "college_name": "生物药物学院",
+    "url": "http://swywxy.cpu.edu.cn/"
+  },
+  {
+    "college_name": "孟目的学院",
+    "url": "http://mhc.cpu.edu.cn/"
+  },
+  {
+    "college_name": "现代制药产业学院",
+    "url": "https://cyxy.cpu.edu.cn/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://wywy.cpu.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://marxism.cpu.edu.cn"
+  },
+  {
+    "college_name": "国际教育学院",
+    "url": "http://gjc.cpu.edu.cn/"
+  }
+]

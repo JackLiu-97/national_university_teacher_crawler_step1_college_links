@@ -1,0 +1,174 @@
+[
+  {
+    "college_name": "数学学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1026"
+  },
+  {
+    "college_name": "物理学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2067"
+  },
+  {
+    "college_name": "化学学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2072"
+  },
+  {
+    "college_name": "机械学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1027"
+  },
+  {
+    "college_name": "电气学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1028"
+  },
+  {
+    "college_name": "能动学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1029"
+  },
+  {
+    "college_name": "电信学部",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1030"
+  },
+  {
+    "college_name": "人工智能学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2207"
+  },
+  {
+    "college_name": "材料学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1032"
+  },
+  {
+    "college_name": "人居学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1033"
+  },
+  {
+    "college_name": "生命学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1034"
+  },
+  {
+    "college_name": "航天学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1035"
+  },
+  {
+    "college_name": "化工学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1036"
+  },
+  {
+    "college_name": "仪器科学与技术学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2217"
+  },
+  {
+    "college_name": "医学部",
+    "url": "https://www.xjtu.edu.cn/yxy_xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1037"
+  },
+  {
+    "college_name": "经金学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1038"
+  },
+  {
+    "college_name": "管理学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1039"
+  },
+  {
+    "college_name": "公管学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1040"
+  },
+  {
+    "college_name": "人文学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1041"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1042"
+  },
+  {
+    "college_name": "法学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1043"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1044"
+  },
+  {
+    "college_name": "体育学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1049"
+  },
+  {
+    "college_name": "继续（网络）教育学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1050"
+  },
+  {
+    "college_name": "国际教育学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1052"
+  },
+  {
+    "college_name": "钱学森学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2157"
+  },
+  {
+    "college_name": "未来技术学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2117"
+  },
+  {
+    "college_name": "西交米兰学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2177"
+  },
+  {
+    "college_name": "国家卓越工程师学院",
+    "url": "https://www.xjtu.edu.cn/xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=2227"
+  },
+  {
+    "college_name": "彭康书院",
+    "url": "https://www.xjtu.edu.cn/bksy/pksy.htm"
+  },
+  {
+    "college_name": "文治书院",
+    "url": "https://www.xjtu.edu.cn/bksy/wzsy.htm"
+  },
+  {
+    "college_name": "宗濂书院",
+    "url": "https://www.xjtu.edu.cn/bksy/zlsy.htm"
+  },
+  {
+    "college_name": "启德书院",
+    "url": "https://www.xjtu.edu.cn/bksy/qdsy.htm"
+  },
+  {
+    "college_name": "仲英书院",
+    "url": "https://www.xjtu.edu.cn/bksy/zysy.htm"
+  },
+  {
+    "college_name": "励志书院",
+    "url": "https://www.xjtu.edu.cn/bksy/lzsy.htm"
+  },
+  {
+    "college_name": "崇实书院",
+    "url": "https://www.xjtu.edu.cn/bksy/cssy.htm"
+  },
+  {
+    "college_name": "南洋书院",
+    "url": "https://www.xjtu.edu.cn/bksy/nysy.htm"
+  },
+  {
+    "college_name": "钱学森书院",
+    "url": "https://www.xjtu.edu.cn/bksy/qxssy.htm"
+  },
+  {
+    "college_name": "基础医学院",
+    "url": "https://www.xjtu.edu.cn/new_son_xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1759"
+  },
+  {
+    "college_name": "公共卫生学院",
+    "url": "https://www.xjtu.edu.cn/new_son_xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1760"
+  },
+  {
+    "college_name": "药学院",
+    "url": "https://www.xjtu.edu.cn/new_son_xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1761"
+  },
+  {
+    "college_name": "法医学院",
+    "url": "https://www.xjtu.edu.cn/new_son_xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1762"
+  },
+  {
+    "college_name": "护理学系",
+    "url": "https://www.xjtu.edu.cn/new_son_xynr.jsp?urltype=tree.TreeTempUrl&wbtreeid=1763"
+  }
+]

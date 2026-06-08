@@ -1,0 +1,70 @@
+[
+  {
+    "college_name": "卓越学院",
+    "url": "https://honors.shisu.edu.cn"
+  },
+  {
+    "college_name": "英语学院",
+    "url": "https://ses.shisu.edu.cn"
+  },
+  {
+    "college_name": "东方语学院",
+    "url": "https://saas.shisu.edu.cn"
+  },
+  {
+    "college_name": "西方语系",
+    "url": "https://selas.shisu.edu.cn"
+  },
+  {
+    "college_name": "俄罗斯东欧中亚学院",
+    "url": "https://sres.shisu.edu.cn"
+  },
+  {
+    "college_name": "法语系",
+    "url": "https://sffs.shisu.edu.cn"
+  },
+  {
+    "college_name": "德语系",
+    "url": "https://sgs.shisu.edu.cn"
+  },
+  {
+    "college_name": "国际教育学院",
+    "url": "https://soe.shisu.edu.cn"
+  },
+  {
+    "college_name": "国际金融贸易学院",
+    "url": "https://sef.shisu.edu.cn"
+  },
+  {
+    "college_name": "国际工商管理学院",
+    "url": "https://sbm.shisu.edu.cn"
+  },
+  {
+    "college_name": "法学院",
+    "url": "https://law.shisu.edu.cn"
+  },
+  {
+    "college_name": "国际关系与公共事务学院",
+    "url": "https://sirpa.shisu.edu.cn"
+  },
+  {
+    "college_name": "高级翻译学院",
+    "url": "https://giit.shisu.edu.cn"
+  },
+  {
+    "college_name": "中文学院/国际文化交流学院",
+    "url": "https://scse.shisu.edu.cn"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://fss.shisu.edu.cn"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "https://sce.shisu.edu.cn"
+  },
+  {
+    "college_name": "海外合作学院",
+    "url": "https://tcos.shisu.edu.cn/"
+  }
+]

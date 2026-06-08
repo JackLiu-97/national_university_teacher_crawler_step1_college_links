@@ -1,0 +1,74 @@
+[
+  {
+    "college_name": "航海学院",
+    "url": "http://nvc.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "轮机工程学院",
+    "url": "http://mec.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "船舶电气工程学院",
+    "url": "http://cbdq.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "信息科学技术学院",
+    "url": "http://ist.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "交通运输工程学院",
+    "url": "http://jt.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "航运经济与管理学院",
+    "url": "http://hg.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "船舶与海洋工程学院",
+    "url": "http://teoec.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "环境科学与工程学院",
+    "url": "http://huangong.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "人工智能学院",
+    "url": "http://ai.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "法学院",
+    "url": "http://law.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://sfl.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "公共管理与人文学院",
+    "url": "http://hums.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://mks.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "理学院",
+    "url": "http://science.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "休斯顿国际学院",
+    "url": "https://houston.dlmu.edu.cn"
+  },
+  {
+    "college_name": "创新创业学院",
+    "url": "http://cxcy.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "http://dlmucec.dlmu.edu.cn/"
+  },
+  {
+    "college_name": "卓越工程师学院",
+    "url": "https://gcee.dlmu.edu.cn/"
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "college_name": "航空学院",
+    "url": "https://hangkong.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "航天学院",
+    "url": "https://hangtian.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "航海学院",
+    "url": "https://hanghai.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "材料学院",
+    "url": "https://cailiao.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "机电学院",
+    "url": "https://jidian.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "动力与能源学院",
+    "url": "https://dongneng.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "电子信息学院",
+    "url": "https://dianzi.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "自动化学院",
+    "url": "https://zdhxy.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "计算机学院",
+    "url": "https://jsj.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "数学与统计学院",
+    "url": "https://math.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "物理科学与技术学院",
+    "url": "https://physics.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "化学与化工学院",
+    "url": "https://huaxue.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "管理学院",
+    "url": "https://som.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "公共政策与管理学院",
+    "url": "https://sppa.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "软件学院",
+    "url": "https://ruanjian.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "生命科学与技术学院",
+    "url": "https://life.nwpu.edu.cn"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "https://wgyxy.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "https://marx.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "集成电路学院（微电子学院）",
+    "url": "https://weidianzi.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "网络空间安全学院/国家保密学院",
+    "url": "https://wlkjaqxy.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "民航学院",
+    "url": "https://minhang.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "人工智能学院",
+    "url": "http://soai.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "教育实验学院/未来技术学院/学科交叉中心",
+    "url": "https://honors.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "国家卓越工程师学院",
+    "url": "https://eliteengineering.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "西北工业大学伦敦玛丽女王大学工程学院",
+    "url": "https://qm.nwpu.edu.cn/"
+  },
+  {
+    "college_name": "西北工业大学莫航学院",
+    "url": "https://mai.nwpu.edu.cn/"
+  }
+]

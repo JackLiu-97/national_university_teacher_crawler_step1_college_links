@@ -1,0 +1,22 @@
+[
+  {
+    "school_name": "南京理工大学",
+    "school_url": "https://www.njust.edu.cn/"
+  },
+  {
+    "school_name": "南京航空航天大学",
+    "school_url": "https://www.nuaa.edu.cn/"
+  },
+  {
+    "school_name": "北京航空航天大学",
+    "school_url": "https://www.buaa.edu.cn/"
+  },
+  {
+    "school_name": "清华大学",
+    "school_url": "https://www.tsinghua.edu.cn/"
+  },
+  {
+    "school_name": "上海交通大学",
+    "school_url": "https://www.sjtu.edu.cn/"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-06-08T17:05:43",
+  "failure_count": 1,
+  "failures": [
+    {
+      "school_name": "海军军医大学",
+      "school_url": "https://www.smmu.edu.cn/",
+      "catalog_index": 53,
+      "output_file": "college_discovery_agent/scrapegraph_multiround_experiment/outputs_985_211/海军军医大学.json",
+      "college_link_count": 0,
+      "rounds": 2,
+      "visited": [
+        "https://www.smmu.edu.cn/",
+        "https://www.smmu.edu.cn/423/list.htm"
+      ],
+      "stop_reason": "no_next_pages",
+      "error_count": 1,
+      "errors": [
+        {
+          "stage": "scrapegraph",
+          "url": "https://www.smmu.edu.cn/",
+          "error": "worker exceeded 23 seconds: /Users/chenglong/Desktop/常用文件/高校专家数据爬虫/.venv/bin/python3 /Users/chenglong/Desktop/常用文件/高校专家数据爬虫/college_discovery_agent/scrapegraph_multiround_experiment/scrapegraph_page_worker.py --source-url"
+        }
+      ],
+      "status": "fail",
+      "skipped_existing_pass": false,
+      "started_at": "2026-06-08T17:04:33",
+      "finished_at": "2026-06-08T17:05:43"
+    }
+  ]
+}

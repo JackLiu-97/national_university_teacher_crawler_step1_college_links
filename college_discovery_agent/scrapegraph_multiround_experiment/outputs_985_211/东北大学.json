@@ -1,0 +1,90 @@
+[
+  {
+    "college_name": "文法学院",
+    "url": "http://www.wfxy.neu.edu.cn/"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://www.marx.neu.edu.cn/"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://www.fsc.neu.edu.cn/"
+  },
+  {
+    "college_name": "艺术学院",
+    "url": "http://www.arts.neu.edu.cn/"
+  },
+  {
+    "college_name": "工商管理学院",
+    "url": "http://sba.neu.edu.cn/"
+  },
+  {
+    "college_name": "理学院",
+    "url": "http://cos.neu.edu.cn/"
+  },
+  {
+    "college_name": "资源与土木工程学院",
+    "url": "http://www.zitu.neu.edu.cn/"
+  },
+  {
+    "college_name": "冶金学院",
+    "url": "http://www.som.neu.edu.cn/"
+  },
+  {
+    "college_name": "材料科学与工程学院",
+    "url": "http://www.mse.neu.edu.cn/"
+  },
+  {
+    "college_name": "机械工程与自动化学院",
+    "url": "http://www.me.neu.edu.cn/"
+  },
+  {
+    "college_name": "信息科学与工程学院",
+    "url": "http://www.ise.neu.edu.cn/"
+  },
+  {
+    "college_name": "计算机科学与工程学院",
+    "url": "http://www.cse.neu.edu.cn/"
+  },
+  {
+    "college_name": "软件学院",
+    "url": "http://sc.neu.edu.cn/"
+  },
+  {
+    "college_name": "医学与生物信息工程学院",
+    "url": "http://www.bmie.neu.edu.cn/"
+  },
+  {
+    "college_name": "生命科学与健康学院",
+    "url": "http://www.clhs.neu.edu.cn/"
+  },
+  {
+    "college_name": "江河建筑学院",
+    "url": "http://www.jz.neu.edu.cn/"
+  },
+  {
+    "college_name": "机器人科学与工程学院",
+    "url": "http://www.rse.neu.edu.cn/"
+  },
+  {
+    "college_name": "未来技术学院",
+    "url": "http://sft.neu.edu.cn/"
+  },
+  {
+    "college_name": "国家卓越工程师学院",
+    "url": "http://www.nsee.neu.edu.cn/"
+  },
+  {
+    "college_name": "继续教育学院",
+    "url": "http://sce.neu.edu.cn/"
+  },
+  {
+    "college_name": "民族教育学院",
+    "url": "http://mzjyxy.neu.edu.cn/"
+  },
+  {
+    "college_name": "创新创业学院",
+    "url": "http://cxzx.neu.edu.cn/"
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "college_name": "海外教育学院",
+    "url": "http://cis.seu.edu.cn/"
+  },
+  {
+    "college_name": "建筑学院",
+    "url": "http://arch.seu.edu.cn/"
+  },
+  {
+    "college_name": "机械工程学院",
+    "url": "http://me.seu.edu.cn"
+  },
+  {
+    "college_name": "能源与环境学院",
+    "url": "http://power.seu.edu.cn/main.htm"
+  },
+  {
+    "college_name": "信息科学与工程学院",
+    "url": "http://radio.seu.edu.cn/"
+  },
+  {
+    "college_name": "土木工程学院",
+    "url": "http://civil.seu.edu.cn/"
+  },
+  {
+    "college_name": "电子科学与工程学院",
+    "url": "http://electronic.seu.edu.cn"
+  },
+  {
+    "college_name": "数学学院",
+    "url": "http://math.seu.edu.cn/"
+  },
+  {
+    "college_name": "自动化学院",
+    "url": "http://automation.seu.edu.cn"
+  },
+  {
+    "college_name": "计算机科学与工程学院",
+    "url": "http://cs.seu.edu.cn"
+  },
+  {
+    "college_name": "物理学院",
+    "url": "http://physics.seu.edu.cn/"
+  },
+  {
+    "college_name": "生物科学与医学工程学院",
+    "url": "https://bme.seu.edu.cn/"
+  },
+  {
+    "college_name": "材料科学与工程学院",
+    "url": "http://smse.seu.edu.cn"
+  },
+  {
+    "college_name": "人文学院",
+    "url": "http://rwxy.seu.edu.cn/"
+  },
+  {
+    "college_name": "经济管理学院",
+    "url": "http://em.seu.edu.cn"
+  },
+  {
+    "college_name": "电气工程学院",
+    "url": "http://ee.seu.edu.cn"
+  },
+  {
+    "college_name": "外国语学院",
+    "url": "http://sfl.seu.edu.cn"
+  },
+  {
+    "college_name": "体育系",
+    "url": "http://tyx.seu.edu.cn"
+  },
+  {
+    "college_name": "化学化工学院",
+    "url": "http://chem.seu.edu.cn"
+  },
+  {
+    "college_name": "交通学院",
+    "url": "http://tc.seu.edu.cn/"
+  },
+  {
+    "college_name": "仪器科学与工程学院",
+    "url": "http://ins.seu.edu.cn"
+  },
+  {
+    "college_name": "艺术学院",
+    "url": "http://arts.seu.edu.cn"
+  },
+  {
+    "college_name": "法学院",
+    "url": "http://law.seu.edu.cn/"
+  },
+  {
+    "college_name": "医学院",
+    "url": "http://med.seu.edu.cn/"
+  },
+  {
+    "college_name": "公共卫生学院",
+    "url": "http://gw.seu.edu.cn/"
+  },
+  {
+    "college_name": "吴健雄学院",
+    "url": "http://wjx.seu.edu.cn"
+  },
+  {
+    "college_name": "软件学院",
+    "url": "http://cose.seu.edu.cn"
+  },
+  {
+    "college_name": "集成电路学院",
+    "url": "http://ic.seu.edu.cn"
+  },
+  {
+    "college_name": "马克思主义学院",
+    "url": "http://marxism.seu.edu.cn/"
+  },
+  {
+    "college_name": "网络空间安全学院",
+    "url": "http://cyber.seu.edu.cn"
+  },
+  {
+    "college_name": "人工智能学院",
+    "url": "http://ai.seu.edu.cn"
+  },
+  {
+    "college_name": "生命科学与技术学院",
+    "url": "http://ils.seu.edu.cn"
+  },
+  {
+    "college_name": "国家卓越工程师学院",
+    "url": "https://gjzygcs.seu.edu.cn/"
+  },
+  {
+    "college_name": "未来技术学院",
+    "url": "http://futuretech.seu.edu.cn"
+  },
+  {
+    "college_name": "新生学院",
+    "url": "http://xsxy.seu.edu.cn"
+  },
+  {
+    "college_name": "统计与数据科学学院",
+    "url": "http://stat.seu.edu.cn"
+  }
+]

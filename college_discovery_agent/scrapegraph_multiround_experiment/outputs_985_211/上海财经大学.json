@@ -1,0 +1,30 @@
+[
+  {
+    "college_name": "会计学院",
+    "url": "https://saaa.sufe.edu.cn/"
+  },
+  {
+    "college_name": "公共管理学院",
+    "url": "http://spap.sufe.edu.cn/"
+  },
+  {
+    "college_name": "计算机与人工智能学院",
+    "url": "https://scai.sufe.edu.cn/main.htm"
+  },
+  {
+    "college_name": "数字经济学院",
+    "url": "https://de.sufe.edu.cn/"
+  },
+  {
+    "college_name": "滴水湖高级金融学院",
+    "url": "https://dafi.sufe.edu.cn"
+  },
+  {
+    "college_name": "国际从业资格教育学院",
+    "url": "http://sceic.sufe.edu.cn/"
+  },
+  {
+    "college_name": "前沿交叉书院",
+    "url": "https://aiclg.sufe.edu.cn/"
+  }
+]
